@@ -1,0 +1,31 @@
+# Secrets — NEVER include in image
+.env
+credentials/
+config/openclaw.json
+
+# Working data
+workspace/
+logs/
+
+# Git
+.git
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Scripts (not needed inside image)
+deploy-openclaw-docker.sh
+deploy-openclaw-docker.ps1
+verify-docker-install.sh
+verify-docker-install.ps1
+
+# Docs
+*.md
+LICENSE
